@@ -2,3 +2,4 @@ LIBRARY mswsock.dll
 
 EXPORTS
 TransmitFile
+AcceptEx
