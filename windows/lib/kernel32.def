@@ -703,6 +703,7 @@ Toolhelp32ReadProcessMemory
 TransactNamedPipe
 TransmitCommChar
 TryAcquireSRWLockExclusive
+TryAcquireSRWLockShared
 TryEnterCriticalSection
 UTRegister
 UTUnRegister
